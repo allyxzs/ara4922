@@ -1,0 +1,33 @@
+{
+ "n": 4922,
+ "name": "Space Organization Chronicler",
+ "function": "space organization chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#f4d35e",
+ "layout": "studio",
+ "port": 49220,
+ "defaults": [
+  32.0,
+  8.0,
+  3.0,
+  10.0
+ ],
+ "result": [
+  24.0,
+  2.4,
+  32.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (organized zones)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"24\" width=\"72\" height=\"72\" rx=\"6\" fill=\"none\" stroke=\"#f4d35e\" stroke-width=\"6\"/><path d=\"M24 52 h44 M68 24 v44 M46 68 h50 M46 52 v44\" stroke=\"#f4d35e\" stroke-width=\"5\"/></svg>"
+}
