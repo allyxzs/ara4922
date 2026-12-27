@@ -1,0 +1,10 @@
+name: ara4922
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Space Organization Chronicler — space organization chronicler with timeline, milestones, notes and retrospective (ARA 4922, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4922:
+    main: src/main.cr
